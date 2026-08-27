@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <PackageId>MDY.SAPB1SL</PackageId>
+    <Version>1.0.0</Version>
+
+    <Authors>Davidson Moura</Authors>
+    <Company>MDY</Company>
+
+    <Description>Biblioteca para integração com SAP Business One Service Layer.</Description>
+
+    <PackageTags>sap b1 service layer api</PackageTags>
+
+    <RepositoryUrl>https://github.com/...</RepositoryUrl>
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Infra\SLs\Entities\" />
+  </ItemGroup>
+
+</Project>
