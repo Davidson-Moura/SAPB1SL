@@ -1,18 +1,19 @@
 ﻿using SapB1SL.Domain.SLs.Models.Connections;
 using System.Text.Json.Serialization;
-using Api.Domain.SLs.Connections;
+using SapB1SL.Domain.SLs.Connections;
+using SapB1SL.Domain.SLs.Batches;
+using SapB1SL.Domain.SLs.Queries;
 using SapB1SL.Domain.Extensions;
 using SapB1SL.Domain.SLs.Errors;
 using SapB1SL.Domain.Exceptions;
-using Api.AppInfra.SLs.Batches;
-using Api.Domain.SLs.Batches;
-using Api.Domain.SLs.Queries;
+using SapB1SL.Infra.SLs.Batches;
+using SapB1SL.Domain.SLs;
 using System.Text.Json;
-using Api.Domain.SLs;
 using System.Text;
 using System.Net;
+using SapB1SL.Domain.SLs.Entities.Enums;
 
-namespace Api.AppInfra.SLs
+namespace SapB1SL.Infra.SLs
 {
     public class SLConnection : ISLConnection, IDisposable
     {
@@ -82,6 +83,7 @@ namespace Api.AppInfra.SLs
                 connection.CompanyDB = _parameters.CompanyDB;
                 connection.SessionId = result.SessionId;
                 connection.SAPVersion = result.Version;
+                connection.Language = _parameters.Language;
                 connection.ExpireDate = DateTime.Now.AddMinutes(result.SessionTimeout - 4);
                 return true;
             }
@@ -93,11 +95,14 @@ namespace Api.AppInfra.SLs
         }
         private async Task<SLLoginResult> InternalLoginAsync(SLLoginParameters parameter)
         {
+            string? language = parameter.Language == SLSuppLangEnum.ln_Null ? null : parameter.Language.ToString();
+
             var payload = new
             {
                 CompanyDB = parameter.CompanyDB,
                 UserName = parameter.UserName,
-                Password = parameter.GetPassword()
+                Password = parameter.GetPassword(),
+                Language = language
             };
 
             using var content = BuildJsonContent(payload);
@@ -204,7 +209,9 @@ namespace Api.AppInfra.SLs
                 parameter.Validate();
                 await InternalLoginAsync(parameter);
             }
-            catch (SAP_B1_SLException exSL) { throw exSL; }
+            catch (SAP_B1_SLException exSL) { 
+                throw exSL;
+            }
             catch (Exception ex)
             {
                 throw new SAP_B1_SLException(SAP_B1_SLErrorEnum.SLLoginError, ex.Message);

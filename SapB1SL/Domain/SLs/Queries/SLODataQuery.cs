@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace Api.Domain.SLs.Queries
+namespace SapB1SL.Domain.SLs.Queries
 {
     /// <summary>
     /// Motor para montar a URI (resource path + query string) de uma requisição OData da Service

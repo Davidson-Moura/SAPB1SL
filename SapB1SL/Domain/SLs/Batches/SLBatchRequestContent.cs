@@ -1,4 +1,4 @@
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Resultado de ISLBatchRequestBuilder.Build(...): o texto multipart/mixed pronto para envio e

@@ -1,10 +1,10 @@
 using System.Net.Http.Headers;
-using Api.Domain.SLs.Batches;
+using SapB1SL.Domain.SLs.Batches;
 using System.Text.Json;
 using SapB1SL.Domain.Exceptions;
 using SapB1SL.Domain.SLs.Errors;
 
-namespace Api.AppInfra.SLs.Batches
+namespace SapB1SL.Infra.SLs.Batches
 {
     /// <summary>
     /// Interpreta a resposta multipart/mixed de um batch da Service Layer: separa o boundary

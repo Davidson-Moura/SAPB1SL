@@ -1,6 +1,6 @@
-using Api.Domain.SLs.Queries;
+using SapB1SL.Domain.SLs.Queries;
 
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Um batch request completo da Service Layer: uma sequência ordenada de operações avulsas

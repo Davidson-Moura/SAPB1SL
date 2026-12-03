@@ -1,6 +1,6 @@
 using SapB1SL.Domain.Exceptions;
 
-namespace Api.Domain.SLs.Queries
+namespace SapB1SL.Domain.SLs.Queries
 {
     /// <summary>
     /// Monta uma expressão de $filter passo a passo. Todas as condições adicionadas em um mesmo

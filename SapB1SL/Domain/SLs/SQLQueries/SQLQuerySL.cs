@@ -1,7 +1,7 @@
 ﻿using System.Security.AccessControl;
 using System.Text.RegularExpressions;
 
-namespace Api.Domain.SLs.SQLQueries
+namespace SapB1SL.Domain.SLs.SQLQueries
 {
     public class SQLQuerySL
     {

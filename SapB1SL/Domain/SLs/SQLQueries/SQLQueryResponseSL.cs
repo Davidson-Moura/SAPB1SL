@@ -1,4 +1,4 @@
-﻿namespace Api.Domain.SLs.SQLQueries
+﻿namespace SapB1SL.Domain.SLs.SQLQueries
 {
     public class SQLQueryResponseSL<T>
     {

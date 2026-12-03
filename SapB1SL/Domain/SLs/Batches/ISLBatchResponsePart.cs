@@ -1,4 +1,4 @@
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Marca um item de SLBatchResponse.Parts: uma SLBatchOperationResponse avulsa (fora de

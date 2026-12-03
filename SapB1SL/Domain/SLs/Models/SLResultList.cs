@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace Api.Domain.SLs.Models
+namespace SapB1SL.Domain.SLs.Models
 {
     public class SLResultList<T>
     {

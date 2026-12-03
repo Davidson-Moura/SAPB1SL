@@ -1,17 +1,20 @@
-﻿namespace SapB1SL.Domain.SLs.Models.Connections
+﻿using SapB1SL.Domain.SLs.Entities.Enums;
+
+namespace SapB1SL.Domain.SLs.Models.Connections
 {
     public sealed record SLLoginParameters(
         string URL,
         string CompanyDB,
         string UserName,
-        bool SLL_Only = false
+        bool SLL_Only = false,
+        SLSuppLangEnum Language = SLSuppLangEnum.ln_Null
     )
     {
         private SLSessionKey? _key;
         internal SLSessionKey Key {
             get
             {
-                _key ??= new SLSessionKey(this.URL, this.CompanyDB, this.UserName);
+                _key ??= new SLSessionKey(this.URL, this.CompanyDB, this.UserName, this.Language);
                 return _key.Value;
             }
         }

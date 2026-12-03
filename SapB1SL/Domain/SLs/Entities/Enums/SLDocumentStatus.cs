@@ -1,4 +1,4 @@
-﻿namespace Api.Domain.SLs.Entities.Enums
+﻿namespace SapB1SL.Domain.SLs.Entities.Enums
 {
     public struct SLDocumentStatus
     {

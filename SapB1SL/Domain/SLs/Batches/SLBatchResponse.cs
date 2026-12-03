@@ -1,6 +1,6 @@
 using SapB1SL.Domain.Exceptions;
 
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Resposta completa de um batch da Service Layer, já interpretada: uma sequência de partes na

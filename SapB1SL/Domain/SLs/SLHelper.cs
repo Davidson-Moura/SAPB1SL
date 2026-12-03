@@ -1,6 +1,6 @@
-﻿using Api.Domain.SLs.Entities.Enums;
+﻿using SapB1SL.Domain.SLs.Entities.Enums;
 
-namespace Api.Domain.SLs
+namespace SapB1SL.Domain.SLs
 {
     public static class SLHelper
     {

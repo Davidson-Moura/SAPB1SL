@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Resposta de uma única operação de um batch da Service Layer: status HTTP, todos os

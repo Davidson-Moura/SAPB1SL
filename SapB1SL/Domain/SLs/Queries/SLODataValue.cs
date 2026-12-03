@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace Api.Domain.SLs.Queries
+namespace SapB1SL.Domain.SLs.Queries
 {
     /// <summary>
     /// Formata valores .NET como literais OData para uso em $filter/$apply — strings entre aspas

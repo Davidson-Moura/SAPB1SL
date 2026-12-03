@@ -1,6 +1,7 @@
-﻿using System.Text.Json.Serialization;
+﻿using SapB1SL.Domain.SLs.Entities.Enums;
+using System.Text.Json.Serialization;
 
-namespace Api.Domain.SLs.Connections
+namespace SapB1SL.Domain.SLs.Connections
 {
     internal class SLConnectionInfos
     {
@@ -12,6 +13,8 @@ namespace Api.Domain.SLs.Connections
         internal string? SessionId { get; set; }
         [JsonIgnore]
         internal string? SAPVersion { get; set; }
+        [JsonIgnore]
+        internal SLSuppLangEnum? Language { get; set; }
         [JsonIgnore]
         internal DateTime ExpireDate { get; set; }
         [JsonIgnore]

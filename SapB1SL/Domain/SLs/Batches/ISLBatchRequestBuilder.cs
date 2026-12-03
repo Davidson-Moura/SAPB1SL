@@ -1,4 +1,4 @@
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Motor que gera o texto multipart/mixed de um batch request da Service Layer a partir de um

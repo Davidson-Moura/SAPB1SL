@@ -1,10 +1,10 @@
-﻿using Api.Domain.SLs.Connections;
-using Api.Domain.SLs.Queries;
-using Api.Domain.SLs.SQLQueries;
+﻿using SapB1SL.Domain.SLs.Connections;
+using SapB1SL.Domain.SLs.Queries;
+using SapB1SL.Domain.SLs.SQLQueries;
 using SapB1SL.Domain.Exceptions;
-using Api.Domain.SLs;
+using SapB1SL.Domain.SLs;
 
-namespace Api.AppInfra.SLs.SQLQueries
+namespace SapB1SL.Infra.SLs.SQLQueries
 {
     public class SQLQuerySLRepository : ISQLQuerySLRepository
     {
@@ -25,7 +25,7 @@ namespace Api.AppInfra.SLs.SQLQueries
         }
         public async Task<SQLQueryResponseSL<T>> List<T>(string sqlCode, params string[] parameters)
         {
-            sqlCode = sqlCode.SQLQuerySLPrefix();
+            //sqlCode = sqlCode.SQLQuerySLPrefix();
             var query = SLODataQuery.For(SLResource.SQLQueries, sqlCode).Action("List");
             foreach (var parameter in parameters) query.Raw(parameter);
             return await _sLConnection.GetAsync<SQLQueryResponseSL<T>>(query);

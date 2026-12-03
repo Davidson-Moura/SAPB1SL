@@ -1,6 +1,6 @@
 using SapB1SL.Domain.Exceptions;
 
-namespace Api.Domain.SLs.Queries
+namespace SapB1SL.Domain.SLs.Queries
 {
     /// <summary>Funções de agregação suportadas em aggregate(...) dentro de um $apply.</summary>
     public enum SLAggregateFunction

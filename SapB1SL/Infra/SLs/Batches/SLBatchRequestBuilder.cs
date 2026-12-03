@@ -1,11 +1,11 @@
-using Api.Domain.SLs.Batches;
+using SapB1SL.Domain.SLs.Batches;
 using SapB1SL.Domain.Exceptions;
 using SapB1SL.Domain.SLs.Errors;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace Api.AppInfra.SLs.Batches
+namespace SapB1SL.Infra.SLs.Batches
 {
     /// <summary>
     /// Gera o texto multipart/mixed de um batch request da Service Layer, reproduzindo o formato

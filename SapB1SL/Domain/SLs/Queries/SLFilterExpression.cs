@@ -1,4 +1,4 @@
-namespace Api.Domain.SLs.Queries
+namespace SapB1SL.Domain.SLs.Queries
 {
     public struct SLQueryDefault
     {

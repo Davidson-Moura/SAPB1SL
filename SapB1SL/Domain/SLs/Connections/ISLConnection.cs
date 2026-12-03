@@ -1,9 +1,9 @@
-﻿using Api.Domain.SLs.Batches;
-using Api.Domain.SLs.Queries;
+﻿using SapB1SL.Domain.SLs.Batches;
+using SapB1SL.Domain.SLs.Queries;
 using SapB1SL.Domain.SLs.Models.Connections;
 using System.Text.Json;
 
-namespace Api.Domain.SLs.Connections
+namespace SapB1SL.Domain.SLs.Connections
 {
     public interface ISLConnection
     {

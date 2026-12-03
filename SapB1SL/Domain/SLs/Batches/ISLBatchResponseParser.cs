@@ -1,6 +1,6 @@
 using System.Net.Http;
 
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Interpreta a resposta multipart/mixed de um POST para "$batch" da Service Layer, devolvendo

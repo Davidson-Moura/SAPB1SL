@@ -21,6 +21,8 @@ namespace SapB1SL.Domain.Exceptions
 
         public string SLMessage { get; set; }
         public string SLCode { get; set; }
+
+        public override string ToString() => $"[{Code} {Message}] {SLCode} {SLMessage}";
     }
     public enum SAP_B1_SLErrorEnum
     {

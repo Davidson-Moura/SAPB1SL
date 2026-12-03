@@ -1,6 +1,6 @@
 using SapB1SL.Domain.Exceptions;
 
-namespace Api.Domain.SLs.Queries
+namespace SapB1SL.Domain.SLs.Queries
 {
     /// <summary>Monta o valor de $orderby — uma lista de "Property asc"/"Property desc", na ordem em que forem adicionadas.</summary>
     public class SLOrderByBuilder

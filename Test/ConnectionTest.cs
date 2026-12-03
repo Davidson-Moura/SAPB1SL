@@ -1,4 +1,7 @@
-﻿namespace Test
+﻿using SapB1SL.Domain.Exceptions;
+using SapB1SL.Infra.SLs;
+
+namespace Test
 {
     [TestClass]
     public sealed class ConnectionTest
@@ -15,6 +18,7 @@
             // This method is called once for the test assembly, after all tests are run.
         }
 
+        
         [ClassInitialize]
         public static void ClassInit(TestContext context)
         {
@@ -39,9 +43,21 @@
             // This method is called after each test method.
         }
 
+        private SapB1SL.Domain.SLs.Models.Connections.SLLoginParameters parameter = TestConfig.LoginParameters;
+        private SapB1SL.Domain.SLs.Models.Connections.SLLoginParameters parameterInvalid = TestConfig.InvalidLoginParameters;
+
         [TestMethod]
-        public void TestMethod1()
+        public async Task TestConnection()
         {
+            SLConnection connection = new SLConnection(parameter);
+            await connection.Test(parameter);
+        }
+        [TestMethod]
+        public async Task TestConnectionWithError()
+        {
+            SLConnection connection = new SLConnection(parameterInvalid);
+            Func<Task> func = () => connection.Test(parameterInvalid);
+            var exceptions = await Assert.ThrowsAsync<SAP_B1_SLException>(func, "Não ocorreu erro em um login inválido.");
         }
     }
 }

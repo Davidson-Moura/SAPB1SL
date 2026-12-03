@@ -1,7 +1,7 @@
 using System.Net.Http;
-using Api.Domain.SLs.Queries;
+using SapB1SL.Domain.SLs.Queries;
 
-namespace Api.Domain.SLs.Batches
+namespace SapB1SL.Domain.SLs.Batches
 {
     /// <summary>
     /// Uma requisição HTTP individual dentro de um batch da Service Layer — qualquer combinação de
